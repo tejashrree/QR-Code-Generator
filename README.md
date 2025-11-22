@@ -36,7 +36,7 @@ A simple and interactive Node.js command-line tool that generates a **QR code** 
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd <project-folder>
 ```
 
